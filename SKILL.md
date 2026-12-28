@@ -1,6 +1,6 @@
 # nextcloud-gtd - GTD File & Folder Management for SKHub
 
-Automated Getting Things Done workflow for Nextcloud on GentisTrust SKHub.
+Automated Getting Things Done workflow for Nextcloud.
 
 ## Overview
 
@@ -81,8 +81,8 @@ Vesper auto-sorts based on:
 
 | Document Type | Keywords | Destination |
 |--------------|----------|-------------|
-| Trust docs | "trust", "UCC", "affidavit", "VSOF" | 03_PROJECTS/S&K_Holdings/ |
-| Business | "SKGentis", "revenue", "DeFi", "trade" | 03_PROJECTS/SKGentis/ |
+| Trust docs | "trust", "UCC", "affidavit", "VSOF" | 03_PROJECTS/Trust/ |
+| Business | "revenue", "DeFi", "trade" | 03_PROJECTS/Business/ |
 | Legal | "contract", "agreement", "signature" | 04_REFERENCE/Legal_Docs/ |
 | Personal | "family", "birthday", "health" | (private Chef folder) |
 | Action items | "TODO", "URGENT", "deadline" | 02_ACTIONS/In_Progress/ |
