@@ -56,8 +56,8 @@ cat > "$CONFIG_DIR/nextcloud-gtd.json" << 'EOF'
   },
   "triage_rules": {
     "keywords": {
-      "trust": "03_PROJECTS/S&K_Holdings/",
-      "SKGentis": "03_PROJECTS/SKGentis/",
+      "trust": "03_PROJECTS/Trust/",
+      "revenue": "03_PROJECTS/Business/",
       "legal": "04_REFERENCE/Legal_Docs/",
       "TODO": "02_ACTIONS/In_Progress/",
       "research": "04_REFERENCE/Research/"
